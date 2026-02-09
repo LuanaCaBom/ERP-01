@@ -1,0 +1,190 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:nome",
+ "creation": "2025-10-15 13:58:50.188420",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "cadastro_do_funcin\u00e1rio_section",
+  "nome",
+  "sobrenome",
+  "nome_completo",
+  "data_de_nascimento",
+  "column_break_uxes",
+  "cpf",
+  "email",
+  "telefone",
+  "informa\u00e7\u00f5es_section",
+  "cargo",
+  "data_de_entrada",
+  "f\u00e9rias",
+  "column_break_ouma",
+  "sal\u00e1rio",
+  "turno",
+  "feriados",
+  "curr\u00edculo_section",
+  "curriculo",
+  "sa\u00edda_section",
+  "data_de_sa\u00edda",
+  "column_break_emjr",
+  "motivo"
+ ],
+ "fields": [
+  {
+   "fieldname": "cadastro_do_funcin\u00e1rio_section",
+   "fieldtype": "Section Break",
+   "label": "Cadastro do Funcin\u00e1rio"
+  },
+  {
+   "fieldname": "nome",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nome",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "sobrenome",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sobrenome",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nome_completo",
+   "fieldtype": "Data",
+   "label": "Nome Completo"
+  },
+  {
+   "fieldname": "data_de_nascimento",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Data de Nascimento",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uxes",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cpf",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "CPF",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "telefone",
+   "fieldtype": "Data",
+   "label": "Telefone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "informa\u00e7\u00f5es_section",
+   "fieldtype": "Section Break",
+   "label": "Informa\u00e7\u00f5es"
+  },
+  {
+   "fieldname": "data_de_entrada",
+   "fieldtype": "Date",
+   "label": "Data de Entrada",
+   "reqd": 1
+  },
+  {
+   "fieldname": "f\u00e9rias",
+   "fieldtype": "Duration",
+   "label": "F\u00e9rias"
+  },
+  {
+   "fieldname": "turno",
+   "fieldtype": "Select",
+   "label": "Turno",
+   "options": "Manh\u00e3\nTarde\nNoite"
+  },
+  {
+   "fieldname": "column_break_ouma",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sal\u00e1rio",
+   "fieldtype": "Float",
+   "label": "Sal\u00e1rio",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "feriados",
+   "fieldtype": "Link",
+   "label": "Feriados",
+   "options": "Holiday List"
+  },
+  {
+   "fieldname": "curr\u00edculo_section",
+   "fieldtype": "Section Break",
+   "label": "Curr\u00edculo"
+  },
+  {
+   "fieldname": "curriculo",
+   "fieldtype": "Text Editor",
+   "label": "Qualifica\u00e7\u00f5es"
+  },
+  {
+   "fieldname": "sa\u00edda_section",
+   "fieldtype": "Section Break",
+   "label": "Sa\u00edda"
+  },
+  {
+   "fieldname": "data_de_sa\u00edda",
+   "fieldtype": "Date",
+   "label": "Data de Sa\u00edda"
+  },
+  {
+   "fieldname": "column_break_emjr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "motivo",
+   "fieldtype": "Text",
+   "label": "Motivo"
+  },
+  {
+   "fieldname": "cargo",
+   "fieldtype": "Data",
+   "label": "Cargo",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-18 19:07:37.563352",
+ "modified_by": "Administrator",
+ "module": "Brecho",
+ "name": "Funcionario",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "autoname": "format:{DD}/{MM}/{YYYY}-{#####}",
+ "creation": "2025-09-01 20:31:59.961703",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "adicionar_produto_ao_estoque_section",
+  "produto",
+  "forncedor",
+  "column_break_ryfh",
+  "quantidade",
+  "estoque_section",
+  "estoque",
+  "column_break_hrhe",
+  "status",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "adicionar_produto_ao_estoque_section",
+   "fieldtype": "Section Break",
+   "label": "Adicionar Produto ao Estoque"
+  },
+  {
+   "fieldname": "produto",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Produto",
+   "options": "Produto",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "produto.status",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ryfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantidade",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantidade",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "estoque_section",
+   "fieldtype": "Section Break",
+   "label": "Estoque"
+  },
+  {
+   "fetch_from": "produto.quantidade",
+   "fieldname": "estoque",
+   "fieldtype": "Int",
+   "label": "Estoque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hrhe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Entrada Estoque",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "forncedor",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Forncedor",
+   "options": "Supplier"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-10-15 15:41:51.421443",
+ "modified_by": "Administrator",
+ "module": "Brecho",
+ "name": "Entrada Estoque",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

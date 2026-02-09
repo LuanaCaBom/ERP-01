@@ -1,0 +1,153 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:nome_do_produto",
+ "creation": "2025-08-27 15:50:25.924649",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "informa\u00e7\u00f5es_do_produto_section",
+  "nome_do_produto",
+  "tamanho",
+  "imagem",
+  "valor",
+  "marca",
+  "column_break_zwzp",
+  "localizacao_fisica",
+  "estado_de_conservacao",
+  "quantidade",
+  "status",
+  "descri\u00e7\u00e3o_section",
+  "descri\u00e7\u00e3o"
+ ],
+ "fields": [
+  {
+   "fieldname": "nome_do_produto",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nome do Produto",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "imagem",
+   "fieldtype": "Attach Image",
+   "label": "Imagem"
+  },
+  {
+   "fieldname": "valor",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Valor Unidade",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "descri\u00e7\u00e3o",
+   "fieldtype": "Text Editor",
+   "label": "Descri\u00e7\u00e3o"
+  },
+  {
+   "default": "Dispon\u00edvel",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Dispon\u00edvel\nEsgotado",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_zwzp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "descri\u00e7\u00e3o_section",
+   "fieldtype": "Section Break",
+   "label": "Descri\u00e7\u00e3o"
+  },
+  {
+   "fieldname": "informa\u00e7\u00f5es_do_produto_section",
+   "fieldtype": "Section Break",
+   "label": "Informa\u00e7\u00f5es do Produto"
+  },
+  {
+   "fieldname": "quantidade",
+   "fieldtype": "Int",
+   "label": "Quantidade",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "marca",
+   "fieldtype": "Data",
+   "label": "Marca"
+  },
+  {
+   "fieldname": "tamanho",
+   "fieldtype": "Data",
+   "label": "Tamanho",
+   "reqd": 1
+  },
+  {
+   "fieldname": "estado_de_conservacao",
+   "fieldtype": "Data",
+   "label": "Estado de Conserva\u00e7\u00e3o"
+  },
+  {
+   "fieldname": "localizacao_fisica",
+   "fieldtype": "Data",
+   "label": "Localiza\u00e7\u00e3o F\u00edsica"
+  }
+ ],
+ "grid_page_length": 50,
+ "image_field": "imagem",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-20 22:35:08.509825",
+ "modified_by": "Administrator",
+ "module": "Brecho",
+ "name": "Produto",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Gerente",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Funcion\u00e1rio",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

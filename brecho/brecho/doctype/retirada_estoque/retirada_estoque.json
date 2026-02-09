@@ -1,0 +1,145 @@
+{
+ "actions": [],
+ "autoname": "format:{DD}/{MM}/{YYYY}-{#####}",
+ "creation": "2025-09-21 14:52:53.568203",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "adicionar_produto_ao_estoque_section",
+  "produto",
+  "valor_unidade",
+  "perda",
+  "column_break_ryfh",
+  "quantidade",
+  "motivo",
+  "outro",
+  "estoque_section",
+  "estoque",
+  "column_break_hrhe",
+  "status",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "adicionar_produto_ao_estoque_section",
+   "fieldtype": "Section Break",
+   "label": "Retirar Produto(s) do Estoque"
+  },
+  {
+   "fieldname": "produto",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Produto",
+   "options": "Produto",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ryfh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantidade",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Quantidade",
+   "non_negative": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "estoque_section",
+   "fieldtype": "Section Break",
+   "label": "Estoque"
+  },
+  {
+   "fetch_from": "produto.quantidade",
+   "fieldname": "estoque",
+   "fieldtype": "Int",
+   "label": "Estoque",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hrhe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "produto.status",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Retirada Estoque",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Retirada Estoque",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "motivo",
+   "fieldtype": "Select",
+   "label": "Motivo",
+   "options": "Mau Estado\nDoa\u00e7\u00e3o"
+  },
+  {
+   "fieldname": "outro",
+   "fieldtype": "Data",
+   "label": "Outro"
+  },
+  {
+   "fetch_from": "produto.valor",
+   "fieldname": "valor_unidade",
+   "fieldtype": "Float",
+   "label": "Valor Unidade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "perda",
+   "fieldtype": "Float",
+   "label": "Perda",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-10-15 15:06:16.704509",
+ "modified_by": "Administrator",
+ "module": "Brecho",
+ "name": "Retirada Estoque",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
